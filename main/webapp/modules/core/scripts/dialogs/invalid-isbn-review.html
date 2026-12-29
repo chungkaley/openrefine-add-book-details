@@ -1,0 +1,46 @@
+<div class="dialog-frame" style="width: 560px;">
+  <div class="dialog-border">
+    <div class="dialog-header" bind="dialogHeader"></div>
+    <div class="dialog-body" bind="dialogBody">
+      <p bind="scope" style="color: #666;"></p>
+      <div bind="itemPanel">
+        <p>
+          <strong bind="position"></strong>
+          <span bind="status" style="margin-left: 0.5em; color: #666;"></span>
+        </p>
+        <table role="presentation" style="width: 100%;">
+          <tr>
+            <td width="30%" style="white-space: nowrap;" bind="rowLabel"></td>
+            <td bind="rowNumber"></td>
+          </tr>
+          <tr>
+            <td style="white-space: nowrap;" bind="valueLabel"></td>
+            <td><code bind="currentValue" style="overflow-wrap: anywhere;"></code></td>
+          </tr>
+          <tr>
+            <td style="white-space: nowrap;" bind="reasonLabel"></td>
+            <td bind="reason"></td>
+          </tr>
+          <tr>
+            <td style="white-space: nowrap;"><label for="$invalid-isbn-review-fix" bind="fixLabel"></label></td>
+            <td><input type="text" bind="fixInput" id="$invalid-isbn-review-fix" size="30" /></td>
+          </tr>
+        </table>
+        <p bind="fixError" style="display: none; color: #c00;"></p>
+      </div>
+      <div bind="summaryPanel" style="display: none;">
+        <p bind="summary"></p>
+      </div>
+    </div>
+    <div class="dialog-footer" bind="dialogFooter">
+      <span bind="stepButtons">
+        <button class="button" type="button" bind="closeButton"></button>
+        <button class="button" type="button" bind="previousButton"></button>
+        <button class="button" type="button" bind="nextButton"></button>
+        <button class="button" type="button" bind="skipButton"></button>
+        <button class="button button-primary" type="button" bind="saveButton"></button>
+      </span>
+      <button class="button button-primary" type="button" bind="doneButton" style="display: none;"></button>
+    </div>
+  </div>
+</div>

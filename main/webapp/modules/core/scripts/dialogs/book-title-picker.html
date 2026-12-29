@@ -1,0 +1,16 @@
+<div class="dialog-frame" style="width: 760px;">
+  <div class="dialog-border">
+    <div class="dialog-header" bind="dialogHeader"></div>
+    <div class="dialog-body" bind="dialogBody">
+      <p bind="intro"></p>
+      <p bind="notFound" style="display: none; color: #666;"></p>
+      <p bind="searchFailed" style="display: none; color: #666;"></p>
+      <div bind="titleList" style="max-height: 420px; overflow-y: auto;"></div>
+      <p bind="chooseAll" style="display: none; color: #c00;"></p>
+    </div>
+    <div class="dialog-footer" bind="dialogFooter">
+      <button class="button button-primary" type="button" bind="continueButton"></button>
+      <button class="button" type="button" bind="cancelButton"></button>
+    </div>
+  </div>
+</div>

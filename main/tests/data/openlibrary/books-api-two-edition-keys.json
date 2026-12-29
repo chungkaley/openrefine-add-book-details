@@ -1,0 +1,110 @@
+{
+  "OLID:OL6363476M": {
+    "url": "http://openlibrary.org/books/OL6363476M/The_hobbit_or_There_and_back_again",
+    "key": "/books/OL6363476M",
+    "title": "The  hobbit, or, There and back again",
+    "identifiers": {
+      "librarything": [
+        "3206242"
+      ],
+      "lccn": [
+        "37038859"
+      ],
+      "openlibrary": [
+        "OL6363476M"
+      ]
+    },
+    "authors": [
+      {
+        "url": "http://openlibrary.org/authors/OL26320A/J.R.R._Tolkien",
+        "name": "J.R.R. Tolkien"
+      }
+    ],
+    "number_of_pages": 310,
+    "pagination": "310 p.",
+    "publishers": [
+      {
+        "name": "G. Allen & Unwin"
+      }
+    ],
+    "publish_date": "1937",
+    "subjects": [
+      {
+        "name": "Fantasy",
+        "url": "https://openlibrary.org/subjects/fantasy"
+      },
+      {
+        "name": "Arkenstone",
+        "url": "https://openlibrary.org/subjects/arkenstone"
+      },
+      {
+        "name": "Battle of Five Armies",
+        "url": "https://openlibrary.org/subjects/battle_of_five_armies"
+      },
+      {
+        "name": "invisibility",
+        "url": "https://openlibrary.org/subjects/invisibility"
+      },
+      {
+        "name": "thrushes",
+        "url": "https://openlibrary.org/subjects/thrushes"
+      },
+      {
+        "name": "eagles",
+        "url": "https://openlibrary.org/subjects/eagles"
+      }
+    ]
+  },
+  "OLID:OL60901920M": {
+    "url": "http://openlibrary.org/books/OL60901920M/Hobbit_Deluxe",
+    "key": "/books/OL60901920M",
+    "title": "Hobbit Deluxe",
+    "identifiers": {
+      "isbn_13": [
+        "9780063473423"
+      ],
+      "openlibrary": [
+        "OL60901920M"
+      ]
+    },
+    "authors": [
+      {
+        "url": "http://openlibrary.org/authors/OL26320A/J.R.R._Tolkien",
+        "name": "J.R.R. Tolkien"
+      }
+    ],
+    "number_of_pages": 384,
+    "publishers": [
+      {
+        "name": "HarperCollins Publishers"
+      }
+    ],
+    "publish_date": "2025",
+    "subjects": [
+      {
+        "name": "Fantasy",
+        "url": "https://openlibrary.org/subjects/fantasy"
+      },
+      {
+        "name": "Arkenstone",
+        "url": "https://openlibrary.org/subjects/arkenstone"
+      },
+      {
+        "name": "Battle of Five Armies",
+        "url": "https://openlibrary.org/subjects/battle_of_five_armies"
+      },
+      {
+        "name": "invisibility",
+        "url": "https://openlibrary.org/subjects/invisibility"
+      },
+      {
+        "name": "thrushes",
+        "url": "https://openlibrary.org/subjects/thrushes"
+      },
+      {
+        "name": "eagles",
+        "url": "https://openlibrary.org/subjects/eagles"
+      }
+    ]
+  }
+}

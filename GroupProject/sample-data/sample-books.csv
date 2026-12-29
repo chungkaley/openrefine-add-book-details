@@ -1,0 +1,20 @@
+case,isbn,title,isbn_mode,title_mode
+valid ISBN-13,9780140328721,Fantastic Mr. Fox,found,
+valid ISBN-13,9780743273565,The Great Gatsby,found,
+valid ISBN-13,9780061120084,To Kill a Mockingbird,found,
+valid ISBN-13,9780451524935,1984,found,
+valid ISBN-13,9780547928227,The Hobbit,found,
+valid ISBN-13,9780062316097,Sapiens: A Brief History of Humankind,found,
+valid ISBN-13,9780374533557,"Thinking, Fast and Slow",found,
+valid ISBN-13,9780141439518,Pride and Prejudice,found,picker; choice applies to all 3 Pride and Prejudice rows
+valid ISBN-10,0439708184,Harry Potter and the Sorcerer's Stone,found,
+valid ISBN-10,0553380168,A Brief History of Time,found,
+valid ISBN-10,0316769487,The Catcher in the Rye,found,
+hyphenated ISBN,978-0-14-143958-7,Emma,found (hyphens removed),picker (many editions)
+hyphenated ISBN,978-0-7434-7712-3,Hamlet,found (hyphens removed),picker (many editions)
+invalid check digit,9780141439510,Pride and Prejudice,skipped (last digit should be 8),picker; choice applies to all 3 Pride and Prejudice rows
+invalid check digit,9780141439840,Dracula,skipped (last digit should be 6),picker (many editions)
+invalid check digit,9781451673310,Fahrenheit 451,skipped (last digit should be 9),
+not in Open Library,9799999999990,,not found (valid check digit; 404 checked),
+blank ISBN,,Pride and Prejudice,skipped (blank),picker; choice applies to all 3 Pride and Prejudice rows
+blank ISBN,,Zxqv Plorbin Moonsoup Quandary,skipped (blank),not found

@@ -1,0 +1,110 @@
+{
+  "ISBN:9780743273565": {
+    "url": "http://openlibrary.org/books/OL46773254M/The_Great_Gatsby",
+    "key": "/books/OL46773254M",
+    "title": "The Great Gatsby",
+    "identifiers": {
+      "isbn_13": [
+        "9780743273565"
+      ],
+      "openlibrary": [
+        "OL46773254M"
+      ]
+    },
+    "authors": [
+      {
+        "url": "http://openlibrary.org/authors/OL27349A/F._Scott_Fitzgerald",
+        "name": "F. Scott Fitzgerald"
+      }
+    ],
+    "number_of_pages": 208,
+    "pagination": "134",
+    "publishers": [
+      {
+        "name": "Independently Published"
+      }
+    ],
+    "publish_date": "2021",
+    "subjects": [
+      {
+        "name": "Modern fiction",
+        "url": "https://openlibrary.org/subjects/modern_fiction"
+      },
+      {
+        "name": "Traffic accidents",
+        "url": "https://openlibrary.org/subjects/traffic_accidents"
+      },
+      {
+        "name": "First loves",
+        "url": "https://openlibrary.org/subjects/first_loves"
+      },
+      {
+        "name": "Classics",
+        "url": "https://openlibrary.org/subjects/classics"
+      },
+      {
+        "name": "Literature",
+        "url": "https://openlibrary.org/subjects/literature"
+      },
+      {
+        "name": "Fiction",
+        "url": "https://openlibrary.org/subjects/fiction"
+      }
+    ]
+  },
+  "ISBN:9780261102217": {
+    "url": "http://openlibrary.org/books/OL37509862M/The_Hobbit",
+    "key": "/books/OL37509862M",
+    "title": "The Hobbit",
+    "identifiers": {
+      "isbn_10": [
+        "0261102214"
+      ],
+      "isbn_13": [
+        "9780261102217"
+      ],
+      "openlibrary": [
+        "OL37509862M"
+      ]
+    },
+    "authors": [
+      {
+        "url": "http://openlibrary.org/authors/OL26320A/J.R.R._Tolkien",
+        "name": "J.R.R. Tolkien"
+      }
+    ],
+    "number_of_pages": 310,
+    "publishers": [
+      {
+        "name": "HarperCollins"
+      }
+    ],
+    "publish_date": "2009",
+    "subjects": [
+      {
+        "name": "Fantasy",
+        "url": "https://openlibrary.org/subjects/fantasy"
+      },
+      {
+        "name": "Arkenstone",
+        "url": "https://openlibrary.org/subjects/arkenstone"
+      },
+      {
+        "name": "Battle of Five Armies",
+        "url": "https://openlibrary.org/subjects/battle_of_five_armies"
+      },
+      {
+        "name": "invisibility",
+        "url": "https://openlibrary.org/subjects/invisibility"
+      },
+      {
+        "name": "thrushes",
+        "url": "https://openlibrary.org/subjects/thrushes"
+      },
+      {
+        "name": "eagles",
+        "url": "https://openlibrary.org/subjects/eagles"
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "numFound": 1001,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 1001,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "",
+  "offset": null,
+  "docs": [
+    {
+      "author_name": ["Bram Stoker"],
+      "edition_count": 1920,
+      "first_publish_year": 1897,
+      "key": "/works/OL85892W",
+      "title": "Dracula",
+      "readinglog_count": 3036,
+      "editions": {
+        "numFound": 1649,
+        "start": 0,
+        "numFoundExact": true,
+        "docs": [
+          {
+            "key": "/books/OL62698499M",
+            "language": ["eng"],
+            "publisher": ["Unknown Publisher"],
+            "publish_date": ["January 26, 2026"]
+          }
+        ]
+      }
+    },
+    {
+      "author_name": ["Bram Stoker", "Mary Shelley", "Robert Louis Stevenson", "Danide", "Núria Pradas", "Carmen Gil",
+        "Bram Stoker", "Juan Antonio Molina Foix", "Mario Montalbán", "Leonard Wolf", "ClassyBookRead", "BRAM STOCKER",
+        "BRAM STOKER", "Anna Gasol Trullols", "Destinyalready Creative Writing Ink", "Bram Stroker", "Fay Weldon",
+        "Bram Stoker.", "Bess Georges", "Alba Pagán", "David Stuart Davies", "David Rogers", "A. R. S. BEL",
+        "Ferdinand Du Chevalier", "Abraham Stoker", "Sarah Prescott", "Alex Rouse", "Bram Stoke", "A. Nessi",
+        "Bram Stoker "],
+      "edition_count": 598,
+      "first_publish_year": 1897,
+      "key": "/works/OL85875W",
+      "title": "Bram Stoker's Dracula omnibus",
+      "readinglog_count": 121,
+      "editions": {
+        "numFound": 427,
+        "start": 0,
+        "numFoundExact": true,
+        "docs": [
+          {
+            "key": "/books/OL60941630M",
+            "language": ["eng"],
+            "publisher": ["Fox Media"],
+            "publish_date": ["2025"]
+          }
+        ]
+      }
+    },
+    {
+      "author_name": ["Bram Stoker", "Bram Stoker", "Bram Bram Stoker"],
+      "edition_count": 387,
+      "first_publish_year": 1937,
+      "key": "/works/OL85889W",
+      "title": "Dracula's Guest and Other Weird Stories",
+      "readinglog_count": 35,
+      "editions": {
+        "numFound": 386,
+        "start": 0,
+        "numFoundExact": true,
+        "docs": [
+          {
+            "key": "/books/OL46065141M",
+            "language": ["eng"],
+            "publisher": ["Columbia University Press"],
+            "publish_date": ["2023"]
+          }
+        ]
+      }
+    }
+  ]
+}

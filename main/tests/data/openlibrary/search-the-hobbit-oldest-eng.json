@@ -1,0 +1,74 @@
+{
+  "numFound": 156,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 156,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "",
+  "offset": null,
+  "docs": [
+    {
+      "author_name": ["J.R.R. Tolkien"],
+      "edition_count": 482,
+      "first_publish_year": 1937,
+      "key": "/works/OL27482W",
+      "title": "The Hobbit",
+      "readinglog_count": 5405,
+      "editions": {
+        "numFound": 200,
+        "start": 0,
+        "numFoundExact": true,
+        "docs": [
+          {
+            "key": "/books/OL6363476M",
+            "language": ["eng"],
+            "publisher": ["G. Allen & Unwin"],
+            "publish_date": ["1937"]
+          }
+        ]
+      }
+    },
+    {
+      "author_name": ["Charles Dixon", "Sean Deming", "J.R.R. Tolkien"],
+      "edition_count": 10,
+      "first_publish_year": 1990,
+      "key": "/works/OL219602W",
+      "title": "The Hobbit",
+      "readinglog_count": 150,
+      "editions": {
+        "numFound": 7,
+        "start": 0,
+        "numFoundExact": true,
+        "docs": [
+          {
+            "key": "/books/OL20943475M",
+            "language": ["eng"],
+            "publisher": ["Unwin Paperbacks"],
+            "publish_date": ["1990"]
+          }
+        ]
+      }
+    },
+    {
+      "author_name": ["J.R.R. Tolkien"],
+      "edition_count": 27,
+      "first_publish_year": 1979,
+      "key": "/works/OL14926019W",
+      "title": "The Hobbit & The Lord of the Rings [collection/set]",
+      "readinglog_count": 99,
+      "editions": {
+        "numFound": 10,
+        "start": 0,
+        "numFoundExact": true,
+        "docs": [
+          {
+            "key": "/books/OL7465910M",
+            "language": ["eng"],
+            "publisher": ["Houghton Mifflin"],
+            "publish_date": ["September 19, 1979"]
+          }
+        ]
+      }
+    }
+  ]
+}

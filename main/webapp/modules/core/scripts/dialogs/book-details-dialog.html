@@ -1,0 +1,176 @@
+<div class="dialog-frame" style="min-width: 600px;">
+  <div class="dialog-border">
+    <div class="dialog-header" bind="dialogHeader"></div>
+    <form bind="form">
+      <div class="dialog-body" bind="dialogBody">
+        <div class="grid-layout layout-normal layout-full">
+          <table role="presentation" style="width: 100%;">
+
+            <!-- Source column -->
+            <tr>
+              <td width="30%" style="white-space: nowrap;"><label for="$book-details-source-col" bind="or_views_sourceCol"></label></td>
+              <td>
+                <select bind="sourceColumnSelect" id="$book-details-source-col"></select>
+                <div style="color: #666; font-size: 0.9em; margin-top: 2px;" bind="columnHint"></div>
+              </td>
+            </tr>
+
+            <!-- Look up by -->
+            <tr>
+              <td style="white-space: nowrap;"><span bind="or_views_lookupBy"></span></td>
+              <td>
+                <input type="radio" name="book-details-mode" value="isbn" checked id="$book-details-isbn" />
+                <label for="$book-details-isbn" bind="or_views_isbnMode"></label>
+                &nbsp;&nbsp;
+                <input type="radio" name="book-details-mode" value="title" id="$book-details-title" />
+                <label for="$book-details-title" bind="or_views_titleMode"></label>
+              </td>
+            </tr>
+
+            <!-- Edition (title mode only, hidden by default) -->
+            <tr bind="editionRow" style="display: none;">
+              <td style="white-space: nowrap;"><label for="$book-details-edition" bind="or_views_edition"></label></td>
+              <td><select bind="editionSelect" id="$book-details-edition"></select></td>
+            </tr>
+
+            <!-- Language (title mode only, hidden by default) -->
+            <tr bind="languageRow" style="display: none;">
+              <td style="white-space: nowrap;"><label for="$book-details-language" bind="or_views_language"></label></td>
+              <td><select bind="languageSelect" id="$book-details-language"></select></td>
+            </tr>
+
+            <!-- Contact email (optional, for Open Library rate limit) -->
+            <tr>
+              <td style="white-space: nowrap;"><label for="$book-details-contact-email" bind="or_views_contactEmail"></label></td>
+              <td>
+                <input type="email" bind="contactEmailInput" id="$book-details-contact-email" size="30" />
+                <div style="color: #666; font-size: 0.9em; margin-top: 2px;" bind="or_views_contactEmailHint"></div>
+              </td>
+            </tr>
+
+            <!-- Spacer -->
+            <tr><td colspan="2" style="padding-top: 8px;"></td></tr>
+
+            <!-- Fields to fetch header -->
+            <tr>
+              <td colspan="2"><strong bind="or_views_fields"></strong></td>
+            </tr>
+
+            <!-- Book title (ISBN mode only, shown by default since ISBN mode is the default) -->
+            <tr bind="bookTitleRow">
+              <td>
+                <input type="checkbox" bind="bookTitleCheckbox" id="$book-details-book-title" />
+                <label for="$book-details-book-title" bind="or_views_bookTitle"></label>
+              </td>
+              <td>
+                <input type="text" bind="bookTitleColInput" size="25" />
+              </td>
+            </tr>
+
+            <!-- ISBN-13 (title mode only, hidden by default) -->
+            <tr bind="isbn13Row" style="display: none;">
+              <td>
+                <input type="checkbox" bind="isbn13Checkbox" id="$book-details-isbn13" />
+                <label for="$book-details-isbn13" bind="or_views_isbn13"></label>
+              </td>
+              <td>
+                <input type="text" bind="isbn13ColInput" size="25" />
+              </td>
+            </tr>
+
+            <!-- Author -->
+            <tr>
+              <td>
+                <input type="checkbox" bind="authorCheckbox" id="$book-details-author" checked />
+                <label for="$book-details-author" bind="or_views_author"></label>
+              </td>
+              <td>
+                <input type="text" bind="authorColInput" size="25" />
+              </td>
+            </tr>
+
+            <!-- Publisher -->
+            <tr>
+              <td>
+                <input type="checkbox" bind="publisherCheckbox" id="$book-details-publisher" checked />
+                <label for="$book-details-publisher" bind="or_views_publisher"></label>
+              </td>
+              <td>
+                <input type="text" bind="publisherColInput" size="25" />
+              </td>
+            </tr>
+
+            <!-- Year published -->
+            <tr>
+              <td>
+                <input type="checkbox" bind="yearCheckbox" id="$book-details-year" checked />
+                <label for="$book-details-year" bind="or_views_year"></label>
+              </td>
+              <td>
+                <input type="text" bind="yearColInput" size="25" />
+              </td>
+            </tr>
+
+            <!-- Page count -->
+            <tr>
+              <td>
+                <input type="checkbox" bind="pagecountCheckbox" id="$book-details-pagecount" />
+                <label for="$book-details-pagecount" bind="or_views_pagecount"></label>
+              </td>
+              <td>
+                <input type="text" bind="pagecountColInput" size="25" />
+              </td>
+            </tr>
+
+            <!-- Subjects -->
+            <tr>
+              <td>
+                <input type="checkbox" bind="subjectsCheckbox" id="$book-details-subjects" />
+                <label for="$book-details-subjects" bind="or_views_subjects"></label>
+              </td>
+              <td>
+                <input type="text" bind="subjectsColInput" size="25" />
+              </td>
+            </tr>
+
+            <!-- Spacer -->
+            <tr><td colspan="2" style="padding-top: 8px;"></td></tr>
+
+            <!-- On failure section -->
+            <tr>
+              <td colspan="2"><strong bind="or_views_onFailure"></strong></td>
+            </tr>
+            <tr>
+              <td>
+                <input type="checkbox" bind="statusColCheckbox" id="$book-details-status-col" />
+                <label for="$book-details-status-col" bind="or_views_statusCol"></label>
+              </td>
+              <td bind="statusColNameRow" style="display: none;">
+                <input type="text" bind="statusColInput" size="25" />
+              </td>
+            </tr>
+
+            <!-- Spacer -->
+            <tr><td colspan="2" style="padding-top: 8px;"></td></tr>
+
+            <!-- Invalid ISBN warning (hidden by default) -->
+            <tr bind="invalidIsbnWarning" style="display: none;">
+              <td colspan="2" style="color: #c00;">
+                <span>&#9888;</span>
+                <span bind="invalidCount"></span>
+                &nbsp;&nbsp;
+                <button type="button" class="button" bind="skipButton"></button>
+                <button type="button" class="button" bind="reviewButton"></button>
+              </td>
+            </tr>
+
+          </table>
+        </div>
+      </div>
+      <div class="dialog-footer" bind="dialogFooter">
+        <button class="button button-primary" type="submit" bind="okButton"></button>
+        <button class="button" type="button" bind="cancelButton"></button>
+      </div>
+    </form>
+  </div>
+</div>
